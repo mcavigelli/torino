@@ -1,4 +1,4 @@
-name := """milano"""
+name := """torino"""
 organization := "org.examples"
 
 version := "1.0-SNAPSHOT"
